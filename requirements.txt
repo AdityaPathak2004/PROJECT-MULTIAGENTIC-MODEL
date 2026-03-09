@@ -1,0 +1,2 @@
+anthropic>=0.50.0
+anyio>=4.0.0
